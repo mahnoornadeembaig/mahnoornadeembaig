@@ -1,32 +1,11 @@
-# MahnoorNadeemBaig
-My GitHub Profile
-# ✨ Meet Miss Mahnoor
+# ✨ Hi, I'm Mahnoor Nadeem!
 
-A curious mind in the world of technology, always exploring, learning, and discovering new possibilities.
+I'm a Computer Science graduate interested in the intersection of technology, people, and the environment. My background includes web development, software applications, and working with technologies such as Python, JavaScript, PHP, C#, and Java.
 
-**Miss Mahnoor** is someone who believes that life doesn't always go according to plan. Sometimes, the most meaningful journeys begin with unexpected turns, new experiences, and opportunities we never imagined.
+Through my academic and personal projects, I've explored different areas of technology, including Artificial Intelligence, Machine Learning, data analysis, and application development. Working on projects such as ClimateAdaptAI, Attendly, and AI Kitchen Companion has helped me understand how technical concepts can be applied to practical problems.
 
-With a background in technology, she explores different areas of software development, artificial intelligence, and digital innovation. For her, every project is more than just writing code — it's an opportunity to learn something new, face challenges, and turn ideas into something meaningful.
+My interests are gradually moving towards areas that bring technology and other disciplines together. I'm particularly interested in Human-Computer Interaction (HCI), Artificial Intelligence, Sustainability Science, and Planetary Health. I want to explore how computational methods, data-driven approaches, and human-centred technologies can help us better understand environmental and societal challenges.
 
-## 🌷 A Little About Her
+Looking ahead, I aim to strengthen my background in AI and data science while developing my research skills in interdisciplinary fields. I'm especially interested in research that connects computer science with sustainability, environmental challenges, and human well-being. My goal is to grow as a technology professional and researcher, contributing to projects that go beyond technical development and create meaningful real-world impact. My long-term goal is to pursue research at the intersection of Computer Science, Human-Computer Interaction, and Sustainability, exploring how technology can support better decisions and improve human well-being.
 
-- 💻 Exploring the Tech world
-- 🌱 Believes in continuous learning and personal growth.
-- 💡 Enjoys turning ideas into practical projects.
-- ✨ Always curious about new technologies and possibilities.
-
-## 🌻 Beyond Technology
-
-Mahnoor believes that everyone has their own timeline in life. She doesn't believe that success requires having everything figured out from the beginning.
-
-She believes in taking small steps, learning from mistakes, embracing unexpected opportunities, and becoming a better version of herself with every experience.
-
-She may not have planned every chapter of her journey, but she's learning to make the most of every page.
-
-> "Not every journey begins with a dream. Some begin with a step, and become meaningful along the way."
-
-## 🤝 A Final Note
-
-She's here to learn, explore, create, and connect with people who share ideas and experiences.
-
-**One step at a time. One lesson at a time. Always growing.** 🌸
+I believe in continuous learning, exploring unfamiliar areas, and allowing each  experience to shape my journey. 🌱
